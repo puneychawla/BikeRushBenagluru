@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
-<title>Scooty Rush: Bengaluru</title>
+<title>Halli Surfer: Bengaluru</title>
 <style>html,body{margin:0;height:100%;background:#000;overflow:hidden;touch-action:none}canvas{display:block}</style>
 </head>
 <body>
@@ -11,7 +11,7 @@
 <script>
 'use strict';
 /* ================================================================
-   SCOOTY RUSH : BENGALURU — scooter runner with roles & routes
+   HALLI SURFER : BENGALURU — scooter runner with roles & routes
    ================================================================ */
 const cv = document.getElementById('c'), ctx = cv.getContext('2d');
 let W, H, DPR, F, HOR;
@@ -1020,8 +1020,8 @@ function menuBackdrop() {
 function drawTitle(y, size) {
   ctx.save(); ctx.translate(W / 2, y); ctx.transform(1, 0, -.14, 1, 0, 0);
   font(900, size); ctx.textAlign = 'center'; ctx.letterSpacing = (size * .02) + 'px';
-  ctx.fillStyle = '#E4572E'; ctx.fillText('SCOOTY RUSH', size * .05, size * .06);
-  ctx.fillStyle = '#FFD23F'; ctx.fillText('SCOOTY RUSH', 0, 0); ctx.letterSpacing = '0px'; ctx.restore();
+  ctx.fillStyle = '#E4572E'; ctx.fillText('HALLI SURFER', size * .05, size * .06);
+  ctx.fillStyle = '#FFD23F'; ctx.fillText('HALLI SURFER', 0, 0); ctx.letterSpacing = '0px'; ctx.restore();
   font(700, 11); const t = 'BENGALURU EDITION'; ctx.letterSpacing = '3px'; const tw = ctx.measureText(t).width + 26; ctx.letterSpacing = '0px';
   rr(W / 2 - tw / 2, y + 14, tw, 24, 12, 'rgba(255,255,255,.08)'); ctx.fillStyle = '#CFCBE0'; ctx.textAlign = 'center'; spaced(t, W / 2 + 1.5, y + 30, 3);
 }
